@@ -1,8 +1,13 @@
+## Roles
+User will access the device as either a **Clinician** or a **Data Entrant**. Determining the role may be set up via the registration/login process, or by changing a toggle/dropdown in the application.
+
+## Prototype
+
 1. Login Page
 ![Login Page](https://raw.githubusercontent.com/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/master/design-docs/prototype/images/Login.jpg)
 2. Landing Page
 ![Login Page](https://raw.githubusercontent.com/Haiti-Distributed-Healthcare-System/senior-design-fa19-sp20/master/design-docs/prototype/images/LandingPage.jpg)
-    Selecting **New Patient** takes user to** 3. New Patient**
+    Selecting **New Patient** takes user to **3. New Patient**
 
     Selecting **Patient Lookup** takes user to **4. Search**
 3. New Patient
