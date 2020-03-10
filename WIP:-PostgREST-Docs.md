@@ -1,5 +1,7 @@
+
 # PostgREST
 [docs](http://postgrest.org/en/v6.0/) & [tutorial](http://postgrest.org/en/v6.0/tutorials/tut0.html)     
+![](http://postgrest.org/en/v6.0/_images/tut0-request-flow.png)
 
 #### Docker Compose Example
 ```yaml
