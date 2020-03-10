@@ -1,5 +1,5 @@
-# PostgREST](https://postgrest.org)
-[docs]() & [tutorial]()     
+# PostgREST
+[docs](http://postgrest.org/en/v6.0/) & [tutorial](http://postgrest.org/en/v6.0/tutorials/tut0.html)     
 
 #### Docker Compose Example
 ```yaml
@@ -31,14 +31,6 @@ services:
   #   - "./pgdata:/var/lib/postgresql/data"
 ```
 
-## Hasura
-[docs]() & [tutorial]()     
-
-
-#### Docker Compose Example
-```yaml
-
-```
 
 
 
