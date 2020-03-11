@@ -15,3 +15,18 @@ If you're a linux user, you'll also need to install [docker-compose](https://doc
 - `docker image ls`, `docker container ls`, `docker volume ls`, will list the respective items. Since containers are built out of layered images, you'll notice that you have a both a "node" image, and a "haiti_pwa" image (which includes the node image within it as a base). Deleting the node image `docker image rm node` is almost never useful, but you might need to remove "haiti_pwa" -> `docker image rm haiti_pwa` to force a new build, if `docker-compose --build` doesn't see that through.
 - `docker exec -it {container name/id} bash` will open an **I**nteractive bash **T**erminal (-it) for you to interface with the inside of your container. 
   - Things like installing a new node package are required to be done within the container.
+
+## Using an external storage solution
+If the database is growing too large for your internal storage, you can mount an external drive and tell docker to use it for hosting.
+- Mount the external drive to a location where you won't run into permission issues, such as `/mnt/external-drive/docker-storage`
+- update ownership of that location to be sure with: `chown -R root:root /mnt/external-drive/docker-storage` and `chmod 701 /mnt/external-drive/docker-storage`.
+- Create `/etc/docker/daemon.json` with the contents:
+```
+{
+    "graph": "/mnt/external-drive/docker-storage"
+}
+```
+- Edit the dockerfile volumes to utilize instead of their defaults `/mnt/external-drive/docker-volumes`.
+- Restart the docker service
+
+After `docker build` or running the entire compose, the external drive will receive all of the contents.
