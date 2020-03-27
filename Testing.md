@@ -10,4 +10,4 @@ We use unit tests to test components in isolation with [react-testing-library](h
 
 All tests / code will pull from our typescript models, which will align with what we receive from PostgREST.
 
-Commands to execute all of the above tests and their reports are listed in the `[package.json](https://github.com/Haiti-Distributed-Healthcare-System/hdhs/blob/feature/postgrest_hook_t11/pwa/package.json)`
+Commands to execute all of the above tests and their reports are listed in the [package.json](https://github.com/Haiti-Distributed-Healthcare-System/hdhs/blob/feature/postgrest_hook_t11/pwa/package.json)
