@@ -14,7 +14,7 @@ Commands to execute all of the above tests and their reports are listed in the [
 
 Commands:
 These commands should be run from within the PWA container with everything spun up.
-If you don't want an interactive bash prompt within the terminal, you can issue the command to run them from the outside with `docker exec {command}`
+If you don't want an interactive bash prompt within the terminal, you can issue the command to run them from the outside with `docker exec haiti_pwa {command}`
 - `npm run test` runs the unit tests in watch mode
 - `npm run test:cov` runs all tests once, and reports the results + a coverage report
 - `npm run cy:run` runs the interaction tests in "headless mode" meaning a browser isn't opened for you to see
