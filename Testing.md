@@ -8,6 +8,12 @@ We use unit tests to test components in isolation with [react-testing-library](h
 [Cypress](https://docs.cypress.io/guides/overview/why-cypress.html) does user interaction tests, which we define as integration tests. These are not implemented into our coverage, but are there as an additional measure to ensure common user flows through the application are never damaged.
 - [Example Integration Test](https://github.com/Haiti-Distributed-Healthcare-System/hdhs/blob/feature/postgrest_hook_t11/pwa/cypress/integration/spec.ts)
 
-All tests / code will pull from our typescript models, which will align with what we receive from PostgREST.
+All tests / code are constructed from typescript models, which will align with what we receive from PostgREST.
 
 Commands to execute all of the above tests and their reports are listed in the [package.json](https://github.com/Haiti-Distributed-Healthcare-System/hdhs/blob/feature/postgrest_hook_t11/pwa/package.json)
+
+Commands:
+- `npm run test` runs the unit tests in watch mode
+- `npm run test:cov` runs all tests once, and reports the results + a coverage report
+- `npm run cy:run` runs the interaction tests in "headless mode" meaning a browser isn't opened for you to see
+- `npm run cy:open` runs the interaction tests in "non headless mode" meaning you see a browser visually run the tests
