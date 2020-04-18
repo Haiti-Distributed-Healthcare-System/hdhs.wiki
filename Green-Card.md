@@ -2,9 +2,9 @@
 
 ### Front
 
-![](https://imgur.com/88526a30-69e9-45e8-8581-d9a697109af8)
+![](https://i.imgur.com/EWpgzND.png)
 
 
 ### Back
 
-![](https://imgur.com/adb3e3d2-11f3-4c04-b939-0fb524d46009)
+![](https://i.imgur.com/WD2Uur8.png)
