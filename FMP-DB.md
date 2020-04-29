@@ -1,5 +1,7 @@
 # Intricacies of the FileMaker Pro Database
 
+## [Schema Images](https://res.cloudinary.com/dheqbiqti/image/upload/v1588182658/CHI/schema.pdf)
+
 ## Main Tables and Descriptions
 
 TODO: fill descriptions for all these tables
@@ -63,4 +65,3 @@ Note: `fk_med_key` is not the primary key of the `meds` table. `fk_med_key` is a
 
 ## DB Diagram
 [[db.png]]
-
